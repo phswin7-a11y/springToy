@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-05-11T15:21:17+0900",
+    date = "2026-05-11T16:07:14+0900",
     comments = "version: 1.5.5.Final, compiler: Eclipse JDT (IDE) 3.46.0.v20260407-0427, environment: Java 21.0.10 (Eclipse Adoptium)"
 )
 @Component
@@ -22,8 +22,8 @@ public class BoardMapperImpl implements BoardMapper {
 
         Board.BoardBuilder board = Board.builder();
 
-        board.title( request.getTitle() );
         board.content( request.getContent() );
+        board.title( request.getTitle() );
 
         return board.build();
     }
@@ -37,10 +37,10 @@ public class BoardMapperImpl implements BoardMapper {
         BoardDTO.Response.ResponseBuilder response = BoardDTO.Response.builder();
 
         response.writerName( boardWriterUsername( board ) );
-        response.id( board.getId() );
-        response.title( board.getTitle() );
         response.content( board.getContent() );
         response.createdAt( board.getCreatedAt() );
+        response.id( board.getId() );
+        response.title( board.getTitle() );
         response.updatedAt( board.getUpdatedAt() );
 
         return response.build();
