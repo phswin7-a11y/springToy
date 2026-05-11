@@ -5,7 +5,14 @@ import jakarta.validation.constraints.NotNull;
 import lombok.*;
 import java.time.LocalDateTime;
 
+/**
+ * 댓글 관련 데이터 전송 객체(DTO)를 정의한 클래스입니다.
+ */
 public class CommentDTO {
+    
+    /**
+     * 댓글 작성 시 사용되는 요청 DTO입니다.
+     */
     @Getter
     @Setter
     @Builder
@@ -22,6 +29,9 @@ public class CommentDTO {
         private Long userId;
     }
 
+    /**
+     * 댓글 조회 시 사용되는 응답 DTO입니다.
+     */
     @Getter
     @Setter
     @Builder

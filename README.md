@@ -28,6 +28,8 @@
 
 ## 🛠️ 실행 방법 (How to Run)
 
+# 로컬에 설치하는방법 docker-compose up db redis -d
+
 ### 1. 로컬 실행 (Local)
 - MySQL(3306 포트)과 Redis(6379 포트)가 설치되어 있어야 합니다.
 - `src/main/resources/application.yml`의 DB 설정을 확인하세요.

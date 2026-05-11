@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+bin/
+out/
+.gradle/
+.settings/
+.classpath
+.project
+
+# Docker data (MySQL)
+mysql_data/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Compiled class files
+*.class
+
+# Generated sources
+src/main/generated/
